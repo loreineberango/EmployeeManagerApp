@@ -24,4 +24,8 @@
 		<EmbeddedResource Remove="EmployeeManagerApp.Tests\**" />
 		<None Remove="EmployeeManagerApp.Tests\**" />
 	</ItemGroup>
+
+	<ItemGroup>
+	  <None Include="EmployeeManagerApp.Tests.csproj" />
+	</ItemGroup>
 </Project>
